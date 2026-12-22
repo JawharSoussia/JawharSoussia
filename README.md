@@ -1,4 +1,4 @@
-# Hi, I'm Jawhar Ben Soussia 👋
+# Hi, I'm Jawhar Ben Soussia 
 
 **Data Scientist · ML & MLOps Engineer · AI Agent Developer**
 
@@ -15,15 +15,15 @@
 
 ## Featured projects
 
-### 📚 StudyOS: Multi-Agent AI Study Assistant *(in progress)*
+###  StudyOS: Multi-Agent AI Study Assistant *(in progress)*
 Cited answers from course PDFs, study plans and quizzes, built on a LangGraph workflow and a CrewAI team.
 `Python` `LangGraph` `CrewAI` `AutoGen` `RAG` `ChromaDB` `MLflow` `Docker`
 
-### 🛡️ Real-Time Cyber Threat Monitoring System
+###  Real-Time Cyber Threat Monitoring System
 Chrome extension and FastAPI backend serving an XGBoost model, deployed on Azure with CI/CD.
 `FastAPI` `XGBoost` `Azure` `Docker`
 
-### 🌾 Water & Agriculture Resource Optimization Pipeline
+###  Water & Agriculture Resource Optimization Pipeline
 ETL/ELT pipeline for satellite and weather data, with Kafka streaming and a real-time dashboard.
 `Kafka` `Airflow` `dbt` `PostgreSQL` `MinIO` `Azure`
 
